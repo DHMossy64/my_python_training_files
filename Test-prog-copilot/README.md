@@ -9,12 +9,16 @@ python "c:\Users\adria\OneDrive\Documents\Python_Progs\Test-prog-copilot\tic_tac
 ```
 
 Controls:
+
 - Enter a number 1-9 to place your mark. Positions map as:
+
   1 | 2 | 3
   4 | 5 | 6
   7 | 8 | 9
 - Type `q`, `quit` or `exit` to leave.
 
 Notes:
+
 - Requires Python 3.6+.
+
 - No external dependencies.
